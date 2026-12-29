@@ -66,7 +66,7 @@ proxies:
     remote-dns-resolve: true
     congestion-controller: bbr
     dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
-    sni: grok.com
+    sni: chatgpt.com
     network: h2
 
   - name: "hp-71-IPv6"
@@ -83,9 +83,42 @@ proxies:
     remote-dns-resolve: true
     congestion-controller: bbr
     dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: chatgpt.com
+    network: h2
+
+  - name: "hp-71.IPv4"
+    type: masque
+    server: 162.159.198.236
+    port: 443
+    private-key: MHcCAQEEIIijA++RBrJATGRSYxhyKSYHXINmv7Tmg3A7VbyX61WVoAoGCCqGSM49AwEHoUQDQgAETm/eVPUqwHk7y80yk0uE3BokO0kqVOuSy/LtRmB6W2AduQJe7SFr8A1g+mQK3puAlilOAJWIu4QxCYVTWVbB9g==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8fd7:86d:911a:84bf:8129
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
     sni: grok.com
     network: h2
 
+  - name: "hp-71.IPv6"
+    type: masque
+    server: 2606:4700:103:0:778d:9482:a95f:e9bb
+    port: 8095
+    private-key: MHcCAQEEIIijA++RBrJATGRSYxhyKSYHXINmv7Tmg3A7VbyX61WVoAoGCCqGSM49AwEHoUQDQgAETm/eVPUqwHk7y80yk0uE3BokO0kqVOuSy/LtRmB6W2AduQJe7SFr8A1g+mQK3puAlilOAJWIu4QxCYVTWVbB9g==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8fd7:86d:911a:84bf:8129
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
+    sni: grok.com
+    network: h2
   
   - name: "hp-71 IPv4"
     type: masque
@@ -101,7 +134,7 @@ proxies:
     remote-dns-resolve: true
     congestion-controller: bbr
     dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
-    sni: grok.com
+    sni: chatgpt.com
     network: h2
 
   - name: "hp-71 IPv6"
@@ -118,7 +151,7 @@ proxies:
     remote-dns-resolve: true
     congestion-controller: bbr
     dns: [ 1.1.1.1, 8.8.8.8, 2606:4700:4700::1111, 2001:4860:4860::8888 ]
-    sni: grok.com
+    sni: chatgpt.com
     network: h2
 
   - name: "⚡️A-hamedp71-4⚡️"
