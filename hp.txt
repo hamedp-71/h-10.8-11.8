@@ -52,7 +52,7 @@ dns:
     - speedtest.cros.wr.pvp.net
 
 proxies:
-  - name: "hp-71 IPv4"
+  - name: "hp-71-IPv4"
     type: masque
     server: 162.159.198.16
     port: 443
@@ -69,7 +69,7 @@ proxies:
     sni: grok.com
     network: h2
 
-  - name: "hp-71 IPv6"
+  - name: "hp-71-IPv6"
     type: masque
     server: 2606:4700:103:0:9932:3656:2cdb:23c1
     port: 443
